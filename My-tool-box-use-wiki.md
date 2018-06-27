@@ -1,1 +1,1 @@
-Welcome to the mytool wiki!
+MyIP.py can get the public network ip address.
