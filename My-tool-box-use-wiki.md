@@ -1,1 +1,0 @@
-MyIP.py can get the public network ip address.
